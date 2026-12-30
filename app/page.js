@@ -46,7 +46,7 @@ export default function Home() {
 
         </Section>
         <Section id="contact" title="Contact">
-          <p className="mb-5 max-w-lg text-muted">Open to QA automation, web development, AI and data analytics roles. The fastest way to reach me is email or phone.</p>
+          <p className="mb-5 max-w-lg text-muted">Open to full-time opportunities. Let&apos;s connect.</p>
           <ul className="space-y-2">
             <li><a className="text-brand underline underline-offset-4" href={`mailto:${profile.email}`}>{profile.email}</a></li>
             <li><a className="hover:text-brand" href={`tel:${profile.phone.replace(/\s/g, "")}`}>{profile.phone}</a></li>
