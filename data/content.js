@@ -1,15 +1,15 @@
 // Edit this file to update the whole site.
 export const profile = {
   name: "Shabana",
-  title: "Software Engineer | QA Automation, Data, Front-End & AI",
+  title: "Aspiring Software Engineer | Python, React, AI & Test Automation",
   tagline:
-  "I build responsive web interfaces, automate the tests that keep software reliable, turn data into decisions, and build LLM-powered tools.",
+  "I build responsive web interfaces, automate the tests that keep software reliable, turn data into decisions, and build AI applications.",
   
   about: [
-    "I am a Computer Science Engineering graduate who builds end to end: a clean front end in HTML, CSS and JavaScript, Python and Django behind it, and MySQL underneath.",
+    "I am a Computer Science Engineering graduate who builds end to end: a clean front end in React and JavaScript, Python with FastAPI or Django behind it, and PostgreSQL or MySQL underneath.",
     "I care about reliability. I design test cases, automate them with Selenium and pytest, and verify behaviour across browsers with BrowserStack and Selenium Grid.",
     "I also turn raw data into decisions. I clean it in Python and SQL and report it in Power BI. In one retail analysis, that surfaced a clear finding: discounts above 40% push margins negative.",
-    "I have also built an LLM agent in Python that uses tool calling to analyze job descriptions against my skills and return structured JSON.",
+    "I also build AI applications. Secure Knowledge Assistant answers questions from documents, using only the ones each user is allowed to read. JD Analyzer Agent compares job descriptions with my skills.",
   ],
   location: "Malappuram, Kerala, India",
   email: "shabanakm56@gmail.com",
@@ -19,6 +19,18 @@ export const profile = {
 };
 
 export const projects = [
+  {
+    name: "Secure Knowledge Assistant: AI Document Assistant with Access Control",
+    stack: ["Python", "FastAPI", "RAG", "PostgreSQL", "Gemini API", "React", "Docker"],
+    problem: "An organisation's documents are not all meant for everyone, so an AI assistant should not answer from a file the user is not allowed to read.",
+    solution: "A web application that answers questions from uploaded documents and shows the source of each answer. The database filters documents by role and department before the AI writes an answer.",
+    contribution: "Designed, built, tested and deployed the full application: back end, front end, database, access rules and admin pages.",
+    outcome: "Live online, with 53 automated tests. The first version scored 50 out of 50 on a custom accuracy test.",
+    live: "https://secure-knowledge-assistant.onrender.com",
+    github: "https://github.com/shabanakm56/secure-knowledge-assistant",
+    featured: true,
+  },
+
   {
     name: "EVESTA: Location-Based Event Recommendation And Discovery Platform using AI",
     stack: ["Django", "MySQL", "Flutter", "Android Studio"],
@@ -54,7 +66,7 @@ export const projects = [
     solution: "Cleaned and validated 9,994 retail transactions, then built a 4-page interactive Power BI dashboard for sales performance reporting.",
     contribution: "Data cleaning, SQL analysis and dashboard design.",
     outcome: "Found that discounts above 40% lead to negative profit margins.",
-    featured: true,
+    github: "https://github.com/shabanakm56/retail-sales-analysis",
   },
 
   {
@@ -79,10 +91,11 @@ export const projects = [
 
 export const skills = {
   "Web & Mobile Development": ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Flutter", "Responsive Web Design", "REST APIs"],
-  "Back-End & Data": ["Python", "Django", "SQL", "MySQL", "Power BI", "Excel"],
+  "Back-End & Data": ["Python", "FastAPI", "Django", "SQL", "PostgreSQL", "MySQL", "Power BI"],
   "QA & Test Automation": ["Selenium", "pytest", "BrowserStack", "Test Case Design", "Cross-Browser Testing"],
-  "AI & LLM": ["LLM Tool Calling", "Prompt Engineering", "Gemini API", "Structured JSON Output"],
-  "Tools": ["Git", "GitHub", "VS Code", "Android Studio", "Vercel"],
+  "AI & LLM": ["RAG", "Vector Search", "LLM Tool Calling", "Prompt Engineering", "Gemini API", "Structured JSON Output"],
+  "Tools": ["Git", "GitHub", "VS Code", "Docker", "Android Studio", "Vercel", "Render"],
+  "Office": ["Excel", "Word", "PowerPoint"],
 };
 
 export const education = [
@@ -92,7 +105,7 @@ export const education = [
 ];
 
 export const certifications = [
-
+  { title: "Career Essentials in Generative AI", place: "Microsoft and LinkedIn Learning", when: "Nov 2026" },
   { title: "GenAI Powered Data Analytics Job Simulation", place: "Tata (Forage)", when: "Jun 2026" },
   { title: "Cyber Security and Ethical Hacking", place: "Metaloop Global IT Services", when: "Jun 2025" },
 ];

@@ -20,6 +20,12 @@ export default function ProjectCard({ p }) {
         <Row label="My role">{p.contribution}</Row>
         <Row label="Outcome"><span className="font-medium text-accent">{p.outcome}</span></Row>
       </dl>
+      {(p.live || p.github) && (
+        <div className="mt-5 flex flex-wrap gap-5 font-medium">
+          {p.live && <a className="text-brand underline underline-offset-4" href={p.live} target="_blank" rel="noreferrer">Open live site</a>}
+          {p.github && <a className="text-brand underline underline-offset-4" href={p.github} target="_blank" rel="noreferrer">View code</a>}
+        </div>
+      )}
     </article>
   );
 }
