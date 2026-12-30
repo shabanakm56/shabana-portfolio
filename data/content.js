@@ -42,12 +42,13 @@ export const projects = [
   },
 
   {
-    name: "QA Test Automation (Codecraft Infotech)",
-    stack: ["Python", "Selenium", "pytest", "BrowserStack"],
-    problem: "Web applications need to work reliably across browsers, and login flows need repeatable checks.",
-    solution: "Wrote test cases for a calculator app, tested a web application on Chrome, Firefox, Edge and Safari, built an automated login suite, and ran cross-browser tests on BrowserStack with Selenium Grid.",
-    contribution: "Wrote the test cases and automation and documented the results at Codecraft Infotech (Sep to Oct 2026).",
-    outcome: "All 10 automated login tests passing, with results documented in public GitHub repositories.",
+    name: "QA Test Automation (Codecraft Infotech Internship)",
+    stack: ["Python", "Selenium WebDriver", "pytest", "BrowserStack"],
+    problem: "A shopping website must work the same way on every browser and phone, and login errors must be caught early.",
+    solution: "Tested a demo shopping site by hand across 8 user flows on Chrome, Firefox, Edge and Safari. Then automated login, sorting and cart tests with Selenium and pytest.",
+    contribution: "Wrote the test cases, built the automated tests and documented the results during my QA internship.",
+    outcome: "All 10 login tests passed, and 6 more tests ran on 6 browser and device setups using BrowserStack, including a real iPhone and a Galaxy phone.",
+    github: "https://github.com/shabanakm56/CODECRAFT_QA_03",
   },
 
   {
@@ -92,7 +93,7 @@ export const projects = [
 export const skills = {
   "Web & Mobile Development": ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Flutter", "Responsive Web Design", "REST APIs"],
   "Back-End & Data": ["Python", "FastAPI", "Django", "SQL", "PostgreSQL", "MySQL", "Power BI"],
-  "QA & Test Automation": ["Selenium", "pytest", "BrowserStack", "Test Case Design", "Cross-Browser Testing"],
+  "QA & Test Automation": ["Manual Testing", "Test Case Design", "Functional Testing", "Negative Testing", "Cross-Browser Testing", "Responsive Testing", "Selenium WebDriver", "pytest", "BrowserStack"],
   "AI & LLM": ["RAG", "Vector Search", "LLM Tool Calling", "Prompt Engineering", "Gemini API", "Structured JSON Output"],
   "Tools": ["Git", "GitHub", "VS Code", "PyCharm", "Jupyter Notebook", "Docker", "Neon", "Render", "Vercel", "Android Studio", "Claude"],
   "Office Tools": ["Microsoft Excel", "Pivot Tables", "Microsoft Word", "Microsoft PowerPoint"],
