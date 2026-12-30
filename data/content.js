@@ -8,7 +8,7 @@ export const profile = {
   about: [
     "I am a Computer Science Engineering graduate who builds end to end: a clean front end in React and JavaScript, Python with FastAPI or Django behind it, and PostgreSQL or MySQL underneath.",
     "I care about reliability. I design test cases, automate them with Selenium and pytest, and verify behaviour across browsers with BrowserStack and Selenium Grid.",
-    "I also turn raw data into decisions. I clean it in Python and SQL and report it in Power BI. In one retail analysis, that surfaced a clear finding: discounts above 40% push margins negative.",
+    "I also turn raw data into decisions. I clean it in Python, analyse it with SQL and report it in Power BI. In one retail analysis, every sale with a discount above 40% made a loss.",
     "I also build AI applications. Secure Knowledge Assistant answers questions from documents, using only the ones each user is allowed to read. JD Analyzer Agent compares job descriptions with my skills.",
   ],
   location: "Malappuram, Kerala, India",
@@ -32,15 +32,6 @@ export const projects = [
   },
 
   {
-    name: "EVESTA: Location-Based Event Recommendation And Discovery Platform using AI",
-    stack: ["Django", "MySQL", "Flutter", "Android Studio"],
-    problem: "People find it hard to discover events happening near them.",
-    solution: "An AI-based platform that recommends nearby events from the user's location, with a user-friendly interface.",
-    contribution: "Designed and built as a team: recommendation logic, UI, and real-time data handling with performance optimization.",
-    outcome: "Delivered as a working final-year team project.",
-  },
-
-  {
     name: "JD Analyzer Agent: LLM Agent for Job Description Matching",
     stack: ["Python", "Gemini API", "Tool Calling", "JSON"],
     problem: "Checking by hand whether a job description fits my skills is slow and inconsistent.",
@@ -61,12 +52,21 @@ export const projects = [
 
   {
     name: "Retail Sales Performance Analysis",
-    stack: ["Python", "SQL", "MySQL", "Power BI"],
-    problem: "Retail sales data needed to be checked and turned into something a team could read and act on.",
-    solution: "Cleaned and validated 9,994 retail transactions, then built a 4-page interactive Power BI dashboard for sales performance reporting.",
-    contribution: "Data cleaning, SQL analysis and dashboard design.",
-    outcome: "Found that discounts above 40% lead to negative profit margins.",
+    stack: ["Python", "pandas", "MySQL", "Excel", "Power BI"],
+    problem: "A store can sell a lot and still lose money, so it needs to know which products, regions and discounts earn a profit.",
+    solution: "Cleaned 9,994 order lines from a public Kaggle dataset in Python, answered 8 business questions with SQL, and built a 4-page interactive Power BI dashboard.",
+    contribution: "Did the full analysis: data cleaning, charts, SQL queries, Excel pivot tables and dashboard design.",
+    outcome: "Found that every sale with a discount above 40% made a loss, and that Furniture had high sales (742K) but little profit (18K).",
     github: "https://github.com/shabanakm56/retail-sales-analysis",
+  },
+
+  {
+    name: "EVESTA: Location-Based Event Recommendation And Discovery Platform using AI",
+    stack: ["Django", "MySQL", "Flutter", "Android Studio"],
+    problem: "People find it hard to discover events happening near them.",
+    solution: "An AI-based platform that recommends nearby events from the user's location, with a user-friendly interface.",
+    contribution: "Designed and built as a team: recommendation logic, UI, and real-time data handling with performance optimization.",
+    outcome: "Delivered as a working final-year team project.",
   },
 
   {
@@ -74,8 +74,8 @@ export const projects = [
     stack: ["Python", "MySQL", "Android Studio"],
     problem: "Tracking student academic performance and assessments is hard to do consistently.",
     solution: "A mobile application with assessment management and progress monitoring features.",
-    contribution: "Developed the application.",
-    outcome: "Research published in IRJMETS (March 2025).",
+    contribution: "Developed the application as part of a team.",
+    outcome: "Completed as a college mini project. Research published in IRJMETS (March 2025).",
   },
 
   {
@@ -94,8 +94,8 @@ export const skills = {
   "Back-End & Data": ["Python", "FastAPI", "Django", "SQL", "PostgreSQL", "MySQL", "Power BI"],
   "QA & Test Automation": ["Selenium", "pytest", "BrowserStack", "Test Case Design", "Cross-Browser Testing"],
   "AI & LLM": ["RAG", "Vector Search", "LLM Tool Calling", "Prompt Engineering", "Gemini API", "Structured JSON Output"],
-  "Tools": ["Git", "GitHub", "VS Code", "Docker", "Android Studio", "Vercel", "Render"],
-  "Office": ["Excel", "Word", "PowerPoint"],
+  "Tools": ["Git", "GitHub", "VS Code", "PyCharm", "Jupyter Notebook", "Docker", "Neon", "Render", "Vercel", "Android Studio", "Claude"],
+  "Office Tools": ["Microsoft Excel", "Pivot Tables", "Microsoft Word", "Microsoft PowerPoint"],
 };
 
 export const education = [
